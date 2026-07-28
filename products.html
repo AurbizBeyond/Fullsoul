@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Products – Full Soul</title>
+  <meta name="description" content="Browse the full collection from Full Soul – shirts, jeans, trousers, and more." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/Full Soul Logo.png" alt="Full Soul" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-block'" />
+      <span class="logo-text" style="display:none">FULL SOUL</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li class="nav-dropdown">
+        <button class="dropdown-toggle active">Products <i class="fa-solid fa-chevron-down" style="font-size:10px;margin-left:4px"></i></button>
+        <div class="dropdown-menu">
+          <a href="products.html">All Products</a>
+          <a href="shirts.html">Shirts</a>
+          <a href="jeans.html">Jeans</a>
+          <a href="trousers.html">Trousers</a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+<button class="hamburger"  aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+    <!--<a href="products.html" class="nav-cta">Shop Now</a>
+    <button class="hamburger"><span></span><span></span><span></span></button>-->
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <div class="mobile-sub">
+    <a href="products.html">All Products</a>
+    <a href="shirts.html">Shirts</a>
+    <a href="jeans.html">Jeans</a>
+    <a href="trousers.html">Trousers</a>
+  </div>
+  <a href="contact.html">Contact Us</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <img src="images/Jeanhero.jpeg" alt="All Products" />
+  <div class="page-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>All Products</span>
+    </div>
+    <h1>The Full <span>Collection</span></h1>
+  </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="products-section">
+  <div class="container">
+    <div class="products-header">
+      <div>
+        <div class="section-label">Browse</div>
+        <h2 class="section-title">All <span>Products</span></h2>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="shirt" onclick="window.location='shirts.html'">Shirts</button>
+        <button class="filter-tab" data-filter="jeans" onclick="window.location='jeans.html'">Jeans</button>
+        <button class="filter-tab" data-filter="trouser" onclick="window.location='trousers.html'">Trousers</button>
+      </div>
+    </div>
+
+    <div class="products-grid stagger">
+
+      <!-- SHIRTS -->
+      <a href="shirts.html" class="product-card reveal" data-category="shirt">
+        <div class="product-card-img">
+          <img src="images/shrt01.jpg" alt="Classic Slim Fit Shirt" />
+          <span class="product-badge badge-new">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Shirt</div>
+          <div class="product-name">Classic Slim Fit Shirt</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="shirts.html" class="product-card reveal" data-category="shirt">
+        <div class="product-card-img">
+          <img src="images/shrt02.jpg" alt="Graphic Print Shirt" />
+          <span class="product-badge badge-sale">Sale</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Shirt</div>
+          <div class="product-name">Graphic Print Shirt</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="shirts.html" class="product-card reveal" data-category="shirt">
+        <div class="product-card-img">
+          <img src="images/shrt03.jpg" alt="Linen Casual Shirt" />
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Shirt</div>
+          <div class="product-name">Linen Casual Shirt</div>
+          <div class="product-footer">
+           
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="shirts.html" class="product-card reveal" data-category="shirt">
+        <div class="product-card-img">
+          <img src="images/shrt04.jpg" alt="Oxford Button-Down" />
+          <span class="product-badge badge-hot">Hot</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Shirt</div>
+          <div class="product-name">Oxford Button-Down</div>
+          <div class="product-footer">
+           
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <!-- JEANS -->
+      <a href="jeans.html" class="product-card reveal" data-category="jeans">
+        <div class="product-card-img">
+          <img src="images/pant01.jpg" alt="Distressed Slim Jeans" />
+          <span class="product-badge badge-hot">Hot</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Jeans</div>
+          <div class="product-name">Distressed Slim Jeans</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="jeans.html" class="product-card reveal" data-category="jeans">
+        <div class="product-card-img">
+          <img src="images/pant02.jpg" alt="Dark Wash Straight" />
+          <span class="product-badge badge-new">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Jeans</div>
+          <div class="product-name">Dark Wash Straight Jeans</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="jeans.html" class="product-card reveal" data-category="jeans">
+        <div class="product-card-img">
+          <img src="images/pant03.jpg" alt="Classic Blue Jeans" />
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Jeans</div>
+          <div class="product-name">Classic Blue Denim</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="jeans.html" class="product-card reveal" data-category="jeans">
+        <div class="product-card-img">
+          <img src="images/pant04.jpg" alt="Ripped Skinny Jeans" />
+          <span class="product-badge badge-sale">Sale</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Jeans</div>
+          <div class="product-name">Ripped Skinny Jeans</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <!-- TROUSERS -->
+      <a href="trousers.html" class="product-card reveal" data-category="trouser">
+        <div class="product-card-img">
+          <img src="images/shorts01.jpg" alt="Urban Slim Trouser" />
+          <span class="product-badge badge-new">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Trouser</div>
+          <div class="product-name">Urban Slim Trouser</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="trousers.html" class="product-card reveal" data-category="trouser">
+        <div class="product-card-img">
+          <img src="images/shorts02.jpg" alt="Tactical Cargo Trouser" />
+          <span class="product-badge badge-hot">Hot</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Trouser</div>
+          <div class="product-name">Tactical Cargo Trouser</div>
+          <div class="product-footer">
+            
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="trousers.html" class="product-card reveal" data-category="trouser">
+        <div class="product-card-img">
+          <img src="images/shorts03.jpg" alt="Classic Chino" />
+          <span class="product-badge badge-sale">Sale</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Trouser</div>
+          <div class="product-name">Classic Chino Trouser</div>
+          <div class="product-footer">
+           
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+      <a href="trousers.html" class="product-card reveal" data-category="trouser">
+        <div class="product-card-img">
+          <img src="images/shorts04.jpg" alt="Smart Formal Trouser" />
+        </div>
+        <div class="product-card-info">
+          <div class="product-category">Trouser</div>
+          <div class="product-name">Smart Formal Trouser</div>
+          <div class="product-footer">
+          
+            <button class="product-btn"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">FULL SOUL</span>
+        <p>Crafted for the bold. Designed for the real. Every garment tells a story — make it yours.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/fullsoulclothing" target="_blank" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100076189912549" class="social-link" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/919249547339" class="social-link" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+       <!--   <a href="#" class="social-link" title="YouTube"><i class="fa-brands fa-youtube"></i></a> -->
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shirts.html">Shirts</a></li>
+          <li><a href="jeans.html">Jeans</a></li>
+          <li><a href="trousers.html">Trousers</a></li>
+          <li><a href="products.html">All Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>
+  <strong>Address :</strong>
+  <a href="https://share.google/NRumzP93NhCZfJ32n" target="_blank">
+    63/1777, 2nd Floor, Space Mall - Jafferkhan Colony Road,<br>
+    Macros Road - 673004
+  </a>
+</li>
+
+<li>
+  <strong>Phone :</strong>
+  <a href="tel:+919249547339">+91 9249547339</a>
+</li>
+
+<li>
+  <strong>E-Mail :</strong>
+  <a href="mailto:info@fullsoul.com">info@fullsoul.com</a><br>
+  <a href="mailto:fullsoulshirts@gmail.com">fullsoulshirts@gmail.com</a>
+</li>
+
+<li>
+  <strong>Time :</strong>
+  <a href="https://share.google/NRumzP93NhCZfJ32n" target="_blank">
+    Mon - Sat : 10:00 AM - 7:30 PM
+  </a>
+</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Full Soul Clothing. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919249547339" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
